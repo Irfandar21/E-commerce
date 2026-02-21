@@ -2,7 +2,7 @@ import React from 'react'
 import "./Hero.css"
 import hand_icon from "../../assets/hand_icon.png"
 import arrow_icon from "../../assets/arrow_icon.png"
-import men from "../../assets/p8.webp"
+import men from "../../assets/p8.png"
 const Hero = () => {
   return (
     <div className='hero'>

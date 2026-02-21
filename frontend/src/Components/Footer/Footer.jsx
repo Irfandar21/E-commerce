@@ -9,7 +9,7 @@ const Footer = () => {
     <div className='footer'>
         <div className="footer-logo">
             <img src={logo} alt="" height="40px" />
-            <p>Shopify</p>
+            <p>K-store</p>
         </div>
         <ul className='footer-links'>
 <li>About</li>
@@ -31,7 +31,7 @@ const Footer = () => {
         </div>
         <div className="footer-copyright">
             <hr/>
-            <p>Copyright @ 2023 - All Right Reserved</p>
+            <p>Copyright @ 2026 - All Right Reserved</p>
         </div>
     </div>
   )
